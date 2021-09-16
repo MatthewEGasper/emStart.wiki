@@ -1,15 +1,17 @@
-# Welcome to the emStart wiki!
+# emStart Product Vision
+This is everything that emStart will become! The project will start out small with a small radio telescope and get upscaled as needed for different applications. The ultimate goal is to create an open-source system that can be reproduced by others and used for research and verification of satellite communications.
 
 ## Description
 This is an emulating system for an existing small radio telescope (SRT). The SRT hardware and software are both open-source, developed by MIT Haystack Observatory. The current system works, but can be improved. To improve it, we need to be able to receive signals at the time we want. Unfortunately, this is not possible for the real SRT system as the signal comes from space and they are not available on demand. To have on-demand signals, we need to build an emulator for the space signals. 
 
-This emulator should have the following two functions:
+This emulator should have the following functions:
 1. Emulate the space signals.
-2. Simulate the rotation of the Earth and the control of the directional antennas.
+2. Emulate the rotation of the Earth
+3. Emulate the control of the directional antennas.
 
 This emulator can also be used in the development and debugging of the satellite transceivers.
 
-## Composition
+## Product Components
 
 ### Earth
 - A 6-DOF robotic arm to move the "Earth".
@@ -26,7 +28,3 @@ This emulator can also be used in the development and debugging of the satellite
 - A fixed antenna.
 - A software-defined radio (SRD) for transmitting space signals (and receiving if needed, as for the case of receiving a signal from a ground-based satellite transmitter).
 - A computer for the SDR. This SDR may have to have GPSDO (GPS disciplined oscillator for high accuracy signal source) for the case of satellite comm. Otherwise, it can be a readily available lost-cost solution HackRFOne.
-
-## Future Applications
-
-This system will be used to emulate the SRT first. It will then be extended to emulate the satellite comm.
