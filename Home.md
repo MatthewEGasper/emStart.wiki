@@ -1,8 +1,8 @@
-    .            ___ _            _    .<br>
-    .  ___ _ __ / __| |_ __ _ _ _| |_  .<br>
-    . / -_) '  \\__ \  _/ _` | '_|  _| .<br>
-    . \___|_|_|_|___/\__\__,_|_|  \__| .<br>
-    .                                  .<br>
+    .             ___ _            _     .
+    .   ___ _ __ / __| |_ __ _ _ _| |_   .
+    .  / -_) '  \\__ \  _/ _` | '_|  _|  .
+    .  \___|_|_|_|___/\__\__,_|_|  \__|  .
+    .                                    .
 
 # emStart Product Vision
 This is everything that emStart will become! The project will start out small with a small radio telescope and get upscaled as needed for different applications. The ultimate goal is to create an open-source system that can be reproduced by others and used for research and verification of satellite communications.
