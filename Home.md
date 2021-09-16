@@ -6,8 +6,6 @@ This emulator should have the following two functions:
 1. Emulate the space signals.
 2. Simulate the rotation of the Earth and the control of the directional antennas.
 
-***
-
 This emulator can also be used in the development and debugging of the satellite transceivers.
 
 ## Ground Station
