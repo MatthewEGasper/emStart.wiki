@@ -1,5 +1,6 @@
 # Welcome to the emStart-Senior-Design wiki!
 
+## Description
 This is an emulating system for an existing small radio telescope (SRT). The SRT hardware and software are both open-source, developed by MIT Haystack Observatory. The current system works, but can be improved. To improve it, we need to be able to receive signals at the time we want. Unfortunately, this is not possible for the real SRT system as the signal comes from space and they are not available on demand. To have on-demand signals, we need to build an emulator for the space signals. 
 
 This emulator should have the following two functions:
@@ -8,6 +9,7 @@ This emulator should have the following two functions:
 
 This emulator can also be used in the development and debugging of the satellite transceivers.
 
+## Composition
 ### Ground Station
 - A "piece of Earth" (which can be a piece of board) to mount the ground-based antenna system.
 - A 2D antenna rotator for the ground station antenna.
