@@ -1,4 +1,4 @@
-# Welcome to the emStart-Senior-Design wiki!
+# Welcome to the emStart wiki!
 
 ## Description
 This is an emulating system for an existing small radio telescope (SRT). The SRT hardware and software are both open-source, developed by MIT Haystack Observatory. The current system works, but can be improved. To improve it, we need to be able to receive signals at the time we want. Unfortunately, this is not possible for the real SRT system as the signal comes from space and they are not available on demand. To have on-demand signals, we need to build an emulator for the space signals. 
