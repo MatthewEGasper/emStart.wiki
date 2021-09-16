@@ -8,18 +8,18 @@ This emulator should have the following two functions:
 
 This emulator can also be used in the development and debugging of the satellite transceivers.
 
-## Ground Station
+### Ground Station
 - A "piece of Earth" (which can be a piece of board) to mount the ground-based antenna system.
 - A 2D antenna rotator for the ground station antenna.
 - A small antenna (patch antenna or helical antenna) for the ground station.
 - An SDR for receiving and transmitting (if needed).
 - An RPi 4 for the SDR and the antenna rotator, which is very likely RTL-SDR for the case of SRT.
 
-## Earth
+### Earth
 - A 6-DOF robotic arm to move the "Earth".
 - A control station for the 6-DOF robotic arm.
 
-## System in Space
+### System in Space
 - A fixed antenna.
 - A software-defined radio (SRD) for transmitting space signals (and receiving if needed, as for the case of receiving a signal from a ground-based satellite transmitter).
 - A computer for the SDR. This SDR may have to have GPSDO (GPS disciplined oscillator for high accuracy signal source) for the case of satellite comm. Otherwise, it can be a readily available lost-cost solution HackRFOne.
