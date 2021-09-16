@@ -27,4 +27,6 @@ This emulator can also be used in the development and debugging of the satellite
 - A software-defined radio (SRD) for transmitting space signals (and receiving if needed, as for the case of receiving a signal from a ground-based satellite transmitter).
 - A computer for the SDR. This SDR may have to have GPSDO (GPS disciplined oscillator for high accuracy signal source) for the case of satellite comm. Otherwise, it can be a readily available lost-cost solution HackRFOne.
 
+## Future Applications
+
 This system will be used to emulate the SRT first. It will then be extended to emulate the satellite comm.
