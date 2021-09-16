@@ -1,1 +1,1 @@
-![ERAU Logo](https://img.favpng.com/13/5/1/embry-riddle-aeronautical-university-organization-logo-font-png-favpng-51ayiYhAsDEi9KvqZRPGYh8ua.jpg)
+![ERAU Logo](https://erau.edu/-/media/ui-images/university/erau-logo.png)
