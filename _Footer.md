@@ -1,1 +1,1 @@
-![ERAU Logo](https://erau.edu/-/media/ui-images/university/erau-logo.png)
+![ERAU Logo](https://en.wikipedia.org/wiki/Embry%E2%80%93Riddle_Aeronautical_University#/media/File:Embry-Riddle_Aeronautical_University_seal.svg)
